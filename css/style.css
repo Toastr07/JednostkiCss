@@ -1,0 +1,46 @@
+html, body {
+	height: 100%;
+}
+
+body {
+	background-image: linear-gradient(135deg, rgb(50, 150, 50), rgb(70, 70, 70));
+	font-family: Arial, sans;
+}
+
+div.rect {
+	font-size: 1vw;
+	font-weight: bold;
+	width: 12.5vw;
+	border-radius: 1vw;
+	border: solid black 0.5vw;
+	background-color: rgb(255, 50, 50);
+	text-align: center;
+	padding: 1vw;
+	margin: 0.5vw;
+}
+
+a {
+	text-decoration: none;
+	color: black;
+}
+
+h1 {
+	font-weight: bold;
+	font-size: 2.5vw;
+	margin: 1vw
+}
+
+p {
+	font-size: 1vw;
+	margin: 1vw
+}
+
+li {
+	font-size: 1vw;
+}
+
+ul.def {
+	list-style-type: disc;
+	margin: 1vw;
+	margin-left: 2vw;
+}
